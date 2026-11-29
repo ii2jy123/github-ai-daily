@@ -1,54 +1,54 @@
-# GitHub 每日精选 · 2026-11-28
+# GitHub 每日精选 · 2026-11-29
 
 覆盖 AI Agent、自动化、效率工具、内容创作、热门项目、知识管理、AI 编程、一人公司。
 说明：根据主题匹配、近期活跃度、总 Star 和历史推荐记录筛选；并非每日涨星排行榜。
 
-**1. OthmanAdi/planning-with-files**
-分类：AI编程/Codex｜⭐ 28,272｜语言：Shell
-简介（原文）：Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn re-injection against 
-地址：https://github.com/OthmanAdi/planning-with-files
+**1. lobehub/lobehub**
+分类：个人效率工具｜⭐ 86,241｜语言：TypeScript
+简介（原文）：🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.
+地址：https://github.com/lobehub/lobehub
 
-**2. Wox-launcher/Wox**
-分类：个人效率工具｜⭐ 27,709｜语言：Go
-简介（原文）：A cross-platform launcher that simply works
-地址：https://github.com/Wox-launcher/Wox
+**2. ccch1mneyyy/dsh-Go**
+分类：AI编程/Codex｜⭐ 34,191｜语言：Dart
+简介（原文）：dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
+地址：https://github.com/ccch1mneyyy/dsh-Go
 
-**3. lissy93/dashy**
-分类：个人效率工具｜⭐ 27,087｜语言：Vue
-简介（原文）：🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more!
-地址：https://github.com/lissy93/dashy
+**3. feder-cr/Jobs_Applier_AI_Agent**
+分类：AI自动化｜⭐ 32,670｜语言：Python
+简介（原文）：AIHawk: AI job application bot, automated job search, job hunting, auto-apply to resume-matching jobs while you sleep.
+地址：https://github.com/feder-cr/Jobs_Applier_AI_Agent
 
-**4. plotly/dash**
-分类：个人效率工具｜⭐ 24,510｜语言：Python
-简介（原文）：Data Apps & Dashboards for Python. No JavaScript Required.
-地址：https://github.com/plotly/dash
+**4. NanmiCoder/cc-haha**
+分类：AI编程/Codex｜⭐ 15,615｜语言：TypeScript
+简介（原文）：本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H5 等远程访问。 | Local-first Claude Code / AI Agent desktop workspace: multi
+地址：https://github.com/NanmiCoder/cc-haha
 
-**5. 1jehuang/jcode**
-分类：AI编程/Codex｜⭐ 22,116｜语言：Rust
-简介（原文）：High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
-地址：https://github.com/1jehuang/jcode
+**5. codexu/note-gen**
+分类：开源知识管理｜⭐ 13,075｜语言：TypeScript
+简介（原文）：Capture first. Organize later. A local-first Markdown app that turns scattered records into clear notes with AI.
+地址：https://github.com/codexu/note-gen
 
-**6. leon-ai/leon**
-分类：个人效率工具｜⭐ 17,732｜语言：TypeScript
-简介（原文）：🧠 Leon is your open-source personal assistant.
-地址：https://github.com/leon-ai/leon
+**6. tryatlas/atlas**
+分类：AI编程/Codex｜⭐ 9,123｜语言：TypeScript
+简介（原文）：Source control for agents. Use multiple coding agents, track their changes and query them in one place
+地址：https://github.com/tryatlas/atlas
 
-**7. iamgio/quarkdown**
-分类：开源知识管理｜⭐ 16,421｜语言：Kotlin
-简介（原文）：🪐 Markdown with superpowers: from ideas to papers, presentations, websites, books, and knowledge bases.
-地址：https://github.com/iamgio/quarkdown
+**7. Orkas-AI/Orkas**
+分类：AI自动化｜⭐ 8,138｜语言：JavaScript
+简介（原文）：Orkas is an open-source (MIT), local-first AI team for your desktop: a Commander turns your goal into to-dos and coordinates 16 built-in specialist agents plus Claude Code, Codex, 
+地址：https://github.com/Orkas-AI/Orkas
 
-**8. tonhowtf/omniget**
-分类：AI编程/Codex｜⭐ 14,748｜语言：Rust
-简介（原文）：Local MCP server that lets Claude Code, Codex, Cursor and Gemini CLI use your own computer and your own logged-in accounts: chats, feeds, browser, files and downloads. Also a downl
-地址：https://github.com/tonhowtf/omniget
+**8. Marker-Inc-Korea/AutoRAG**
+分类：开源知识管理｜⭐ 6,085｜语言：TypeScript
+简介（原文）：Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important info and files.
+地址：https://github.com/Marker-Inc-Korea/AutoRAG
 
-**9. n8n-io/nod**
-分类：个人效率工具｜⭐ 4,503｜语言：TypeScript
-简介（原文）：Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the m
-地址：https://github.com/n8n-io/nod
+**9. zk-org/zk**
+分类：开源知识管理｜⭐ 2,885｜语言：Go
+简介（原文）：A plain text note-taking assistant
+地址：https://github.com/zk-org/zk
 
-**10. gamosoft/NoteDiscovery**
-分类：开源知识管理｜⭐ 2,892｜语言：JavaScript
-简介（原文）：Your Self-Hosted Knowledge Base
-地址：https://github.com/gamosoft/NoteDiscovery
+**10. felinics/Memoh**
+分类：个人效率工具｜⭐ 2,834｜语言：Go
+简介（原文）：✨ The open-source multi-agent platform. Every agent gets its own computer, desktop, network, and long-term memory.  You can bring your own key, or host your coding agent like Claud
+地址：https://github.com/felinics/Memoh
