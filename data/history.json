@@ -1,14 +1,4 @@
 [
-  "langgenius/dify",
-  "Panniantong/Agent-Reach",
-  "microsoft/ai-agents-for-beginners",
-  "codewhale-hq/Codewhale",
-  "public-apis/public-apis",
-  "freeCodeCamp/freeCodeCamp",
-  "morluto/rea",
-  "EbookFoundation/free-programming-books",
-  "openclaw/openclaw",
-  "affaan-m/ECC",
   "nilbuild/developer-roadmap",
   "awesome-selfhosted/awesome-selfhosted",
   "vinta/awesome-python",
@@ -198,5 +188,15 @@
   "Orkas-AI/Orkas",
   "Marker-Inc-Korea/AutoRAG",
   "zk-org/zk",
-  "felinics/Memoh"
+  "felinics/Memoh",
+  "OpenMontageInc/OpenMontage",
+  "cypress-io/cypress",
+  "gogs/gogs",
+  "HKUDS/Vibe-Trading",
+  "kajisho5/ffmpeg-skill",
+  "microsoft/TokenEconomizer",
+  "silverbulletmd/silverbullet",
+  "pbek/QOwnNotes",
+  "eugeniughelbur/obsidian-second-brain",
+  "chaitin/MonkeyCode"
 ]
