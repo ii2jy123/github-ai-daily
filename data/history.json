@@ -1,14 +1,4 @@
 [
-  "nilbuild/developer-roadmap",
-  "awesome-selfhosted/awesome-selfhosted",
-  "vinta/awesome-python",
-  "mattpocock/skills",
-  "obra/superpowers",
-  "NousResearch/hermes-agent",
-  "n8n-io/n8n",
-  "ohmyzsh/ohmyzsh",
-  "Significant-Gravitas/AutoGPT",
-  "can1357/oh-my-pi",
   "langflow-ai/langflow",
   "langchain-ai/langchain",
   "excalidraw/excalidraw",
@@ -198,5 +188,15 @@
   "silverbulletmd/silverbullet",
   "pbek/QOwnNotes",
   "eugeniughelbur/obsidian-second-brain",
-  "chaitin/MonkeyCode"
+  "chaitin/MonkeyCode",
+  "codecrafters-io/build-your-own-x",
+  "hindsightai/hindsight",
+  "wshobson/agents",
+  "VectifyAI/PageIndex",
+  "ahujasid/mcp-for-blender",
+  "Agenta-AI/agenta",
+  "inkeep/open-knowledge",
+  "basicmachines-co/basic-memory",
+  "freeplane/freeplane",
+  "Smaug6739/Alexandrie"
 ]

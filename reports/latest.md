@@ -1,54 +1,54 @@
-# GitHub 每日精选 · 2026-11-30
+# GitHub 每日精选 · 2026-12-02
 
 覆盖 AI Agent、自动化、效率工具、内容创作、热门项目、知识管理、AI 编程、一人公司。
 说明：根据主题匹配、近期活跃度、总 Star 和历史推荐记录筛选；并非每日涨星排行榜。
 
-**1. OpenMontageInc/OpenMontage**
-分类：AI Agent｜⭐ 84,392｜语言：Python
-简介（原文）：World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into
-地址：https://github.com/OpenMontageInc/OpenMontage
+**1. codecrafters-io/build-your-own-x**
+分类：全部热门项目｜⭐ 566,746｜语言：Markdown
+简介（原文）：Master programming by recreating your favorite technologies from scratch.
+地址：https://github.com/codecrafters-io/build-your-own-x
 
-**2. cypress-io/cypress**
-分类：AI自动化｜⭐ 51,054｜语言：TypeScript
-简介（原文）：Fast, easy and reliable testing for anything that runs in a browser.
-地址：https://github.com/cypress-io/cypress
+**2. hindsightai/hindsight**
+分类：AI Agent｜⭐ 64,434｜语言：Python
+简介（原文）：Hindsight: Agent Memory That Learns
+地址：https://github.com/hindsightai/hindsight
 
-**3. gogs/gogs**
-分类：AI Agent｜⭐ 48,017｜语言：Go
-简介（原文）：The painless way to host your own Git service
-地址：https://github.com/gogs/gogs
+**3. wshobson/agents**
+分类：AI Agent｜⭐ 43,109｜语言：Python
+简介（原文）：Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by ge
+地址：https://github.com/wshobson/agents
 
-**4. HKUDS/Vibe-Trading**
-分类：AI Agent｜⭐ 39,342｜语言：Python
-简介（原文）："Vibe-Trading: Your Personal Trading Agent"
-地址：https://github.com/HKUDS/Vibe-Trading
+**4. VectifyAI/PageIndex**
+分类：AI Agent｜⭐ 40,858｜语言：Python
+简介（原文）：📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG
+地址：https://github.com/VectifyAI/PageIndex
 
-**5. kajisho5/ffmpeg-skill**
-分类：AI编程/Codex｜⭐ 12,809｜语言：Python
-简介（原文）：Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platf
-地址：https://github.com/kajisho5/ffmpeg-skill
+**5. ahujasid/mcp-for-blender**
+分类：AI内容创作｜⭐ 36,608｜语言：Python
+简介（原文）：Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.
+地址：https://github.com/ahujasid/mcp-for-blender
 
-**6. microsoft/TokenEconomizer**
-分类：AI编程/Codex｜⭐ 8,252｜语言：Python
-简介（原文）：Experience-Driven Black-Box Cost Control for Coding Agents
-地址：https://github.com/microsoft/TokenEconomizer
+**6. Agenta-AI/agenta**
+分类：AI自动化｜⭐ 4,955｜语言：TypeScript
+简介（原文）：Agenta is a workspace where you and your team build agents and automations.
+地址：https://github.com/Agenta-AI/agenta
 
-**7. silverbulletmd/silverbullet**
-分类：开源知识管理｜⭐ 6,680｜语言：TypeScript
-简介（原文）：The malleable knowledge base for you and your team. Powered by Markdown and Lua.
-地址：https://github.com/silverbulletmd/silverbullet
+**7. inkeep/open-knowledge**
+分类：开源知识管理｜⭐ 4,948｜语言：TypeScript
+简介（原文）：Beautiful, AI-native markdown IDE and LLM wiki
+地址：https://github.com/inkeep/open-knowledge
 
-**8. pbek/QOwnNotes**
-分类：开源知识管理｜⭐ 5,984｜语言：C++
-简介（原文）：QOwnNotes is a plain-text file notepad and todo-list manager with Markdown support and Nextcloud / ownCloud integration.
-地址：https://github.com/pbek/QOwnNotes
+**8. basicmachines-co/basic-memory**
+分类：开源知识管理｜⭐ 4,798｜语言：Python
+简介（原文）：AI conversations that actually remember. Never re-explain your project to your AI again. Join our Discord: https://discord.gg/tyvKNccgqN
+地址：https://github.com/basicmachines-co/basic-memory
 
-**9. eugeniughelbur/obsidian-second-brain**
-分类：开源知识管理｜⭐ 5,509｜语言：Python
-简介（原文）：Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown in your Obsidian vault. New: Crew, one shared logbook so Claude Code, Codex, Cursor and Gro
-地址：https://github.com/eugeniughelbur/obsidian-second-brain
+**9. freeplane/freeplane**
+分类：开源知识管理｜⭐ 4,556｜语言：Java
+简介（原文）：Application for Mind Mapping, Knowledge Management, Project Management. Develop, organize and communicate your ideas and knowledge in the most effective way.
+地址：https://github.com/freeplane/freeplane
 
-**10. chaitin/MonkeyCode**
-分类：AI编程/Codex｜⭐ 5,401｜语言：TypeScript
-简介（原文）：企业级 AI 办公工作台
-地址：https://github.com/chaitin/MonkeyCode
+**10. Smaug6739/Alexandrie**
+分类：开源知识管理｜⭐ 3,960｜语言：Vue
+简介（原文）：📚 The open-source, offline-first Notion, Obsidian & Confluence alternative. Advanced Markdown, multi-tenant teams, OIDC/SSO, and local S3 backups. Deploy in one command.
+地址：https://github.com/Smaug6739/Alexandrie
