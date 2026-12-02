@@ -1,54 +1,54 @@
-# GitHub 每日精选 · 2026-12-02
+# GitHub 每日精选 · 2026-12-03
 
 覆盖 AI Agent、自动化、效率工具、内容创作、热门项目、知识管理、AI 编程、一人公司。
 说明：根据主题匹配、近期活跃度、总 Star 和历史推荐记录筛选；并非每日涨星排行榜。
 
-**1. codecrafters-io/build-your-own-x**
-分类：全部热门项目｜⭐ 566,746｜语言：Markdown
-简介（原文）：Master programming by recreating your favorite technologies from scratch.
-地址：https://github.com/codecrafters-io/build-your-own-x
+**1. affaan-m/ECC**
+分类：个人效率工具、全部热门项目｜⭐ 315,258｜语言：JavaScript
+简介（原文）：The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+地址：https://github.com/affaan-m/ECC
 
-**2. hindsightai/hindsight**
-分类：AI Agent｜⭐ 64,434｜语言：Python
-简介（原文）：Hindsight: Agent Memory That Learns
-地址：https://github.com/hindsightai/hindsight
+**2. langgenius/dify**
+分类：AI Agent、AI自动化｜⭐ 162,304｜语言：Python
+简介（原文）：Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to pr
+地址：https://github.com/langgenius/dify
 
-**3. wshobson/agents**
-分类：AI Agent｜⭐ 43,109｜语言：Python
-简介（原文）：Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by ge
-地址：https://github.com/wshobson/agents
+**3. Panniantong/Agent-Reach**
+分类：AI Agent、AI自动化｜⭐ 116,711｜语言：Python
+简介（原文）：Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
+地址：https://github.com/Panniantong/Agent-Reach
 
-**4. VectifyAI/PageIndex**
-分类：AI Agent｜⭐ 40,858｜语言：Python
-简介（原文）：📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG
-地址：https://github.com/VectifyAI/PageIndex
+**4. microsoft/ai-agents-for-beginners**
+分类：AI Agent、AI内容创作｜⭐ 81,545｜语言：Jupyter Notebook
+简介（原文）：18 Lessons to Get Started Building AI Agents
+地址：https://github.com/microsoft/ai-agents-for-beginners
 
-**5. ahujasid/mcp-for-blender**
-分类：AI内容创作｜⭐ 36,608｜语言：Python
-简介（原文）：Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.
-地址：https://github.com/ahujasid/mcp-for-blender
+**5. LibreChat-AI/LibreChat**
+分类：AI Agent、AI内容创作｜⭐ 47,767｜语言：TypeScript
+简介（原文）：The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpre
+地址：https://github.com/LibreChat-AI/LibreChat
 
-**6. Agenta-AI/agenta**
-分类：AI自动化｜⭐ 4,955｜语言：TypeScript
-简介（原文）：Agenta is a workspace where you and your team build agents and automations.
-地址：https://github.com/Agenta-AI/agenta
+**6. codewhale-hq/Codewhale**
+分类：AI Agent、AI编程/Codex｜⭐ 41,215｜语言：Rust
+简介（原文）：Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.
+地址：https://github.com/codewhale-hq/Codewhale
 
-**7. inkeep/open-knowledge**
-分类：开源知识管理｜⭐ 4,948｜语言：TypeScript
-简介（原文）：Beautiful, AI-native markdown IDE and LLM wiki
-地址：https://github.com/inkeep/open-knowledge
+**7. public-apis/public-apis**
+分类：全部热门项目｜⭐ 502,649｜语言：Python
+简介（原文）：A collective list of free APIs
+地址：https://github.com/public-apis/public-apis
 
-**8. basicmachines-co/basic-memory**
-分类：开源知识管理｜⭐ 4,798｜语言：Python
-简介（原文）：AI conversations that actually remember. Never re-explain your project to your AI again. Join our Discord: https://discord.gg/tyvKNccgqN
-地址：https://github.com/basicmachines-co/basic-memory
+**8. morluto/rea**
+分类：全部热门项目｜⭐ 487,244｜语言：TypeScript
+简介（原文）：Reverse engineer anything with agents, from app behavior down to native binaries.
+地址：https://github.com/morluto/rea
 
-**9. freeplane/freeplane**
-分类：开源知识管理｜⭐ 4,556｜语言：Java
-简介（原文）：Application for Mind Mapping, Knowledge Management, Project Management. Develop, organize and communicate your ideas and knowledge in the most effective way.
-地址：https://github.com/freeplane/freeplane
+**9. freeCodeCamp/freeCodeCamp**
+分类：全部热门项目｜⭐ 459,872｜语言：TypeScript
+简介（原文）：freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.
+地址：https://github.com/freeCodeCamp/freeCodeCamp
 
-**10. Smaug6739/Alexandrie**
-分类：开源知识管理｜⭐ 3,960｜语言：Vue
-简介（原文）：📚 The open-source, offline-first Notion, Obsidian & Confluence alternative. Advanced Markdown, multi-tenant teams, OIDC/SSO, and local S3 backups. Deploy in one command.
-地址：https://github.com/Smaug6739/Alexandrie
+**10. EbookFoundation/free-programming-books**
+分类：全部热门项目｜⭐ 403,070｜语言：Python
+简介（原文）：:books: Freely available programming books
+地址：https://github.com/EbookFoundation/free-programming-books

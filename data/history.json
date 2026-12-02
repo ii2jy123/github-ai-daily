@@ -1,14 +1,4 @@
 [
-  "langflow-ai/langflow",
-  "langchain-ai/langchain",
-  "excalidraw/excalidraw",
-  "shadcn-ui/ui",
-  "microsoft/generative-ai-for-beginners",
-  "stablyai/orca",
-  "paperclipai/paperclip",
-  "rasbt/LLMs-from-scratch",
-  "microsoft/playwright",
-  "puppeteer/puppeteer",
   "D4Vinci/Scrapling",
   "infiniflow/ragflow",
   "rtk-ai/rtk",
@@ -198,5 +188,15 @@
   "inkeep/open-knowledge",
   "basicmachines-co/basic-memory",
   "freeplane/freeplane",
-  "Smaug6739/Alexandrie"
+  "Smaug6739/Alexandrie",
+  "affaan-m/ECC",
+  "langgenius/dify",
+  "Panniantong/Agent-Reach",
+  "microsoft/ai-agents-for-beginners",
+  "LibreChat-AI/LibreChat",
+  "codewhale-hq/Codewhale",
+  "public-apis/public-apis",
+  "morluto/rea",
+  "freeCodeCamp/freeCodeCamp",
+  "EbookFoundation/free-programming-books"
 ]
