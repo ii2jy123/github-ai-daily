@@ -1,14 +1,4 @@
 [
-  "ZhuLinsen/daily_stock_analysis",
-  "asgeirtj/system_prompts_leaks",
-  "shanraisshan/claude-code-best-practice",
-  "openinterpreter/openinterpreter",
-  "Mintplex-Labs/anything-llm",
-  "vectorize-io/hindsight",
-  "hesreallyhim/awesome-claude-code",
-  "huginn/huginn",
-  "HKUDS/nanobot",
-  "usebruno/bruno",
   "shareAI-lab/learn-claude-code",
   "zhayujie/CowAgent",
   "apache/airflow",
@@ -198,5 +188,15 @@
   "mattpocock/skills",
   "practical-tutorials/project-based-learning",
   "NousResearch/hermes-agent",
-  "n8n-io/n8n"
+  "n8n-io/n8n",
+  "deepseek-ai/deepseek-harness",
+  "ohmyzsh/ohmyzsh",
+  "langflow-ai/langflow",
+  "stablyai/orca",
+  "langchain-ai/langchain",
+  "excalidraw/excalidraw",
+  "shadcn-ui/ui",
+  "microsoft/generative-ai-for-beginners",
+  "paperclipai/paperclip",
+  "rasbt/LLMs-from-scratch"
 ]
