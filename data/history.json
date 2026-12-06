@@ -1,14 +1,4 @@
 [
-  "shareAI-lab/learn-claude-code",
-  "zhayujie/CowAgent",
-  "apache/airflow",
-  "siyuan-note/siyuan",
-  "files-community/Files",
-  "langchain-ai/langgraph",
-  "sxyazi/yazi",
-  "tinyhumansai/openhuman",
-  "wshobson/agents",
-  "lyogavin/airllm",
   "fastlane/fastlane",
   "CorentinTh/it-tools",
   "appsmithorg/appsmith",
@@ -198,5 +188,15 @@
   "shadcn-ui/ui",
   "microsoft/generative-ai-for-beginners",
   "paperclipai/paperclip",
-  "rasbt/LLMs-from-scratch"
+  "rasbt/LLMs-from-scratch",
+  "D4Vinci/Scrapling",
+  "microsoft/playwright",
+  "puppeteer/puppeteer",
+  "infiniflow/ragflow",
+  "rtk-ai/rtk",
+  "career-ops-hq/career-ops",
+  "ruvnet/ruflo",
+  "hugohe3/ppt-master",
+  "rohitg00/ai-engineering-from-scratch",
+  "mvanhorn/last30days-skill"
 ]
