@@ -1,14 +1,4 @@
 [
-  "fastlane/fastlane",
-  "CorentinTh/it-tools",
-  "appsmithorg/appsmith",
-  "ShareX/ShareX",
-  "TriliumNext/Trilium",
-  "CopilotKit/CopilotKit",
-  "virgiliojr94/book-to-skill",
-  "Tencent/WeKnora",
-  "QwenLM/qwen-code",
-  "tonhowtf/omniget",
   "jwasham/coding-interview-university",
   "OthmanAdi/planning-with-files",
   "Wox-launcher/Wox",
@@ -198,5 +188,15 @@
   "ruvnet/ruflo",
   "hugohe3/ppt-master",
   "rohitg00/ai-engineering-from-scratch",
-  "mvanhorn/last30days-skill"
+  "mvanhorn/last30days-skill",
+  "obra/superpowers",
+  "ZhuLinsen/daily_stock_analysis",
+  "thedaviddias/Front-End-Checklist",
+  "asgeirtj/system_prompts_leaks",
+  "shanraisshan/claude-code-best-practice",
+  "openinterpreter/openinterpreter",
+  "Mintplex-Labs/anything-llm",
+  "hesreallyhim/awesome-claude-code",
+  "huginn/huginn",
+  "HKUDS/nanobot"
 ]
