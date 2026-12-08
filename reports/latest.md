@@ -1,54 +1,54 @@
-# GitHub 每日精选 · 2026-12-07
+# GitHub 每日精选 · 2026-12-08
 
 覆盖 AI Agent、自动化、效率工具、内容创作、热门项目、知识管理、AI 编程、一人公司。
 说明：根据主题匹配、近期活跃度、总 Star 和历史推荐记录筛选；并非每日涨星排行榜。
 
-**1. obra/superpowers**
-分类：全部热门项目｜⭐ 334,118｜语言：Shell
-简介（原文）：An agentic skills framework & software development methodology that works.
-地址：https://github.com/obra/superpowers
+**1. ayghri/i-have-adhd**
+分类：个人效率工具｜⭐ 65,397｜语言：Python
+简介（原文）：A skill to stop your coding agent from burying the answer. ADHD-friendly output.
+地址：https://github.com/ayghri/i-have-adhd
 
-**2. ZhuLinsen/daily_stock_analysis**
-分类：AI Agent｜⭐ 76,509｜语言：Python
-简介（原文）：LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notif
-地址：https://github.com/ZhuLinsen/daily_stock_analysis
+**2. usebruno/bruno**
+分类：AI自动化｜⭐ 48,789｜语言：JavaScript
+简介（原文）：Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)
+地址：https://github.com/usebruno/bruno
 
-**3. thedaviddias/Front-End-Checklist**
-分类：AI Agent｜⭐ 74,946｜语言：MDX
-简介（原文）：🗂 The essential checklist for modern web development, for humans and AI agents
-地址：https://github.com/thedaviddias/Front-End-Checklist
+**3. zhayujie/CowAgent**
+分类：AI Agent｜⭐ 48,274｜语言：Python
+简介（原文）：Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight,
+地址：https://github.com/zhayujie/CowAgent
 
-**4. asgeirtj/system_prompts_leaks**
-分类：AI内容创作｜⭐ 74,221｜语言：Python
-简介（原文）：Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, Ope
-地址：https://github.com/asgeirtj/system_prompts_leaks
+**4. siyuan-note/siyuan**
+分类：AI Agent｜⭐ 47,599｜语言：TypeScript
+简介（原文）：An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作
+地址：https://github.com/siyuan-note/siyuan
 
-**5. shanraisshan/claude-code-best-practice**
-分类：AI Agent｜⭐ 69,719｜语言：HTML
-简介（原文）：from vibe coding to agentic engineering - practice makes claude perfect
-地址：https://github.com/shanraisshan/claude-code-best-practice
+**5. files-community/Files**
+分类：个人效率工具｜⭐ 47,045｜语言：C#
+简介（原文）：A modern file manager that helps users organize their files and folders.
+地址：https://github.com/files-community/Files
 
-**6. openinterpreter/openinterpreter**
-分类：AI编程/Codex｜⭐ 69,034｜语言：Rust
-简介（原文）：A coding agent for open models like Kimi K3.1 and GLM 5.3
-地址：https://github.com/openinterpreter/openinterpreter
+**6. langchain-ai/langgraph**
+分类：AI内容创作｜⭐ 45,990｜语言：Python
+简介（原文）：Build resilient agents.
+地址：https://github.com/langchain-ai/langgraph
 
-**7. Mintplex-Labs/anything-llm**
-分类：AI Agent｜⭐ 68,976｜语言：JavaScript
-简介（原文）：Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience 
-地址：https://github.com/Mintplex-Labs/anything-llm
+**7. lyogavin/airllm**
+分类：AI内容创作｜⭐ 44,056｜语言：Jupyter Notebook
+简介（原文）：AirLLM 2.8T LLM inference with single 4GB GPU
+地址：https://github.com/lyogavin/airllm
 
-**8. hesreallyhim/awesome-claude-code**
-分类：AI编程/Codex｜⭐ 59,541｜语言：Python
-简介（原文）：A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropi
-地址：https://github.com/hesreallyhim/awesome-claude-code
+**8. sxyazi/yazi**
+分类：个人效率工具｜⭐ 43,988｜语言：Rust
+简介（原文）：💥 Blazing fast terminal file manager written in Rust, based on async I/O.
+地址：https://github.com/sxyazi/yazi
 
-**9. huginn/huginn**
-分类：AI自动化｜⭐ 50,728｜语言：Ruby
-简介（原文）：Create agents that monitor and act on your behalf.  Your agents are standing by!
-地址：https://github.com/huginn/huginn
+**9. can1357/oh-my-pi**
+分类：AI Agent｜⭐ 40,737｜语言：TypeScript
+简介（原文）：⌥ Coding agent with the IDE wired in. Built by Stencil Labs.
+地址：https://github.com/can1357/oh-my-pi
 
-**10. HKUDS/nanobot**
-分类：AI Agent｜⭐ 50,596｜语言：Python
-简介（原文）：Your lightweight open-source personal agent.
-地址：https://github.com/HKUDS/nanobot
+**10. AgriciDaniel/claude-obsidian**
+分类：开源知识管理｜⭐ 17,027｜语言：Python
+简介（原文）：Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain Markdown you own. AI n
+地址：https://github.com/AgriciDaniel/claude-obsidian

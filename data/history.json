@@ -1,14 +1,4 @@
 [
-  "jwasham/coding-interview-university",
-  "OthmanAdi/planning-with-files",
-  "Wox-launcher/Wox",
-  "lissy93/dashy",
-  "plotly/dash",
-  "super-productivity/super-productivity",
-  "1jehuang/jcode",
-  "leon-ai/leon",
-  "iamgio/quarkdown",
-  "ccch1mneyyy/dsh-TUI",
   "lobehub/lobehub",
   "feder-cr/Jobs_Applier_AI_Agent",
   "ccch1mneyyy/dsh-Go",
@@ -198,5 +188,15 @@
   "Mintplex-Labs/anything-llm",
   "hesreallyhim/awesome-claude-code",
   "huginn/huginn",
-  "HKUDS/nanobot"
+  "HKUDS/nanobot",
+  "ayghri/i-have-adhd",
+  "usebruno/bruno",
+  "zhayujie/CowAgent",
+  "siyuan-note/siyuan",
+  "files-community/Files",
+  "langchain-ai/langgraph",
+  "lyogavin/airllm",
+  "sxyazi/yazi",
+  "can1357/oh-my-pi",
+  "AgriciDaniel/claude-obsidian"
 ]
