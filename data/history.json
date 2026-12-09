@@ -1,14 +1,4 @@
 [
-  "lobehub/lobehub",
-  "feder-cr/Jobs_Applier_AI_Agent",
-  "ccch1mneyyy/dsh-Go",
-  "NanmiCoder/cc-haha",
-  "codexu/note-gen",
-  "tryatlas/atlas",
-  "Orkas-AI/Orkas",
-  "YaoApp/yao",
-  "vastsa/PI-Desktop",
-  "Marker-Inc-Korea/AutoRAG",
   "OpenMontageInc/OpenMontage",
   "gogs/gogs",
   "kajisho5/ffmpeg-skill",
@@ -198,5 +188,15 @@
   "lyogavin/airllm",
   "sxyazi/yazi",
   "can1357/oh-my-pi",
-  "AgriciDaniel/claude-obsidian"
+  "AgriciDaniel/claude-obsidian",
+  "tinyhumansai/openhuman",
+  "ShareX/ShareX",
+  "CorentinTh/it-tools",
+  "virgiliojr94/book-to-skill",
+  "TriliumNext/Trilium",
+  "Tencent/WeKnora",
+  "QwenLM/qwen-code",
+  "nocobase/nocobase",
+  "haiwen/seafile",
+  "elie222/rakazo"
 ]

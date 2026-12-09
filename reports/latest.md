@@ -1,54 +1,54 @@
-# GitHub 每日精选 · 2026-12-08
+# GitHub 每日精选 · 2026-12-09
 
 覆盖 AI Agent、自动化、效率工具、内容创作、热门项目、知识管理、AI 编程、一人公司。
 说明：根据主题匹配、近期活跃度、总 Star 和历史推荐记录筛选；并非每日涨星排行榜。
 
-**1. ayghri/i-have-adhd**
-分类：个人效率工具｜⭐ 65,397｜语言：Python
-简介（原文）：A skill to stop your coding agent from burying the answer. ADHD-friendly output.
-地址：https://github.com/ayghri/i-have-adhd
+**1. tinyhumansai/openhuman**
+分类：开源知识管理｜⭐ 43,096｜语言：Rust
+简介（原文）：The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.
+地址：https://github.com/tinyhumansai/openhuman
 
-**2. usebruno/bruno**
-分类：AI自动化｜⭐ 48,789｜语言：JavaScript
-简介（原文）：Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)
-地址：https://github.com/usebruno/bruno
+**2. ShareX/ShareX**
+分类：个人效率工具｜⭐ 41,944｜语言：C#
+简介（原文）：ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and 
+地址：https://github.com/ShareX/ShareX
 
-**3. zhayujie/CowAgent**
-分类：AI Agent｜⭐ 48,274｜语言：Python
-简介（原文）：Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight,
-地址：https://github.com/zhayujie/CowAgent
+**3. CorentinTh/it-tools**
+分类：个人效率工具｜⭐ 41,465｜语言：Vue
+简介（原文）：Collection of handy online tools for developers, with great UX. 
+地址：https://github.com/CorentinTh/it-tools
 
-**4. siyuan-note/siyuan**
-分类：AI Agent｜⭐ 47,599｜语言：TypeScript
-简介（原文）：An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作
-地址：https://github.com/siyuan-note/siyuan
+**4. virgiliojr94/book-to-skill**
+分类：开源知识管理｜⭐ 40,049｜语言：Python
+简介（原文）：Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.
+地址：https://github.com/virgiliojr94/book-to-skill
 
-**5. files-community/Files**
-分类：个人效率工具｜⭐ 47,045｜语言：C#
-简介（原文）：A modern file manager that helps users organize their files and folders.
-地址：https://github.com/files-community/Files
+**5. TriliumNext/Trilium**
+分类：开源知识管理｜⭐ 39,391｜语言：TypeScript
+简介（原文）：Build your personal knowledge base with Trilium Notes
+地址：https://github.com/TriliumNext/Trilium
 
-**6. langchain-ai/langgraph**
-分类：AI内容创作｜⭐ 45,990｜语言：Python
-简介（原文）：Build resilient agents.
-地址：https://github.com/langchain-ai/langgraph
+**6. Tencent/WeKnora**
+分类：AI内容创作｜⭐ 39,189｜语言：Go
+简介（原文）：Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.
+地址：https://github.com/Tencent/WeKnora
 
-**7. lyogavin/airllm**
-分类：AI内容创作｜⭐ 44,056｜语言：Jupyter Notebook
-简介（原文）：AirLLM 2.8T LLM inference with single 4GB GPU
-地址：https://github.com/lyogavin/airllm
+**7. QwenLM/qwen-code**
+分类：AI编程/Codex｜⭐ 31,237｜语言：TypeScript
+简介（原文）：An open-source AI coding agent that lives in your terminal.
+地址：https://github.com/QwenLM/qwen-code
 
-**8. sxyazi/yazi**
-分类：个人效率工具｜⭐ 43,988｜语言：Rust
-简介（原文）：💥 Blazing fast terminal file manager written in Rust, based on async I/O.
-地址：https://github.com/sxyazi/yazi
+**8. nocobase/nocobase**
+分类：AI编程/Codex｜⭐ 25,188｜语言：TypeScript
+简介（原文）：NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase provides the foundation and gover
+地址：https://github.com/nocobase/nocobase
 
-**9. can1357/oh-my-pi**
-分类：AI Agent｜⭐ 40,737｜语言：TypeScript
-简介（原文）：⌥ Coding agent with the IDE wired in. Built by Stencil Labs.
-地址：https://github.com/can1357/oh-my-pi
+**9. haiwen/seafile**
+分类：开源知识管理｜⭐ 15,526｜语言：C
+简介（原文）：Beyond file syncing and sharing, a new way to organize your files with extensible file properties and flexible views
+地址：https://github.com/haiwen/seafile
 
-**10. AgriciDaniel/claude-obsidian**
-分类：开源知识管理｜⭐ 17,027｜语言：Python
-简介（原文）：Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain Markdown you own. AI n
-地址：https://github.com/AgriciDaniel/claude-obsidian
+**10. elie222/rakazo**
+分类：个人效率工具｜⭐ 11,465｜语言：TypeScript
+简介（原文）：Open-source Grok Bot alternative. Choose your own model and sandbox.
+地址：https://github.com/elie222/rakazo
