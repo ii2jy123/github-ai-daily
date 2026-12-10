@@ -1,14 +1,4 @@
 [
-  "OpenMontageInc/OpenMontage",
-  "gogs/gogs",
-  "kajisho5/ffmpeg-skill",
-  "microsoft/TokenEconomizer",
-  "silverbulletmd/silverbullet",
-  "pbek/QOwnNotes",
-  "eugeniughelbur/obsidian-second-brain",
-  "chaitin/MonkeyCode",
-  "Agenta-AI/agenta",
-  "inkeep/open-knowledge",
   "codecrafters-io/build-your-own-x",
   "basicmachines-co/basic-memory",
   "freeplane/freeplane",
@@ -198,5 +188,15 @@
   "QwenLM/qwen-code",
   "nocobase/nocobase",
   "haiwen/seafile",
-  "elie222/rakazo"
+  "elie222/rakazo",
+  "OthmanAdi/planning-with-files",
+  "Wox-launcher/Wox",
+  "lissy93/dashy",
+  "plotly/dash",
+  "1jehuang/jcode",
+  "leon-ai/leon",
+  "iamgio/quarkdown",
+  "microsoft/FreeHand",
+  "n8n-io/nod",
+  "chaitin/MonkeyAI"
 ]
