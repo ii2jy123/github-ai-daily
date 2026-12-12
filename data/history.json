@@ -1,14 +1,4 @@
 [
-  "affaan-m/ECC",
-  "langgenius/dify",
-  "Panniantong/Agent-Reach",
-  "microsoft/ai-agents-for-beginners",
-  "codewhale-hq/Codewhale",
-  "public-apis/public-apis",
-  "morluto/rea",
-  "freeCodeCamp/freeCodeCamp",
-  "EbookFoundation/free-programming-books",
-  "openclaw/openclaw",
   "bojieli/ai-agent-book",
   "nilbuild/developer-roadmap",
   "awesome-selfhosted/awesome-selfhosted",
@@ -198,5 +188,15 @@
   "tryatlas/atlas",
   "Orkas-AI/Orkas",
   "Marker-Inc-Korea/AutoRAG",
-  "xianyu110/awesome-openclaw-tutorial"
+  "xianyu110/awesome-openclaw-tutorial",
+  "OpenMontageInc/OpenMontage",
+  "cypress-io/cypress",
+  "gogs/gogs",
+  "kajisho5/ffmpeg-skill",
+  "microsoft/TokenEconomizer",
+  "silverbulletmd/silverbullet",
+  "pbek/QOwnNotes",
+  "eugeniughelbur/obsidian-second-brain",
+  "tianma-if/edgeever",
+  "gnekt/My-Brain-Is-Full-Crew"
 ]
