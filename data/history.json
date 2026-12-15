@@ -1,14 +1,4 @@
 [
-  "D4Vinci/Scrapling",
-  "infiniflow/ragflow",
-  "rtk-ai/rtk",
-  "career-ops-hq/career-ops",
-  "ruvnet/ruflo",
-  "rohitg00/ai-engineering-from-scratch",
-  "hugohe3/ppt-master",
-  "mvanhorn/last30days-skill",
-  "can1357/oh-my-pi",
-  "Anil-matcha/Open-Generative-AI",
   "obra/superpowers",
   "ZhuLinsen/daily_stock_analysis",
   "asgeirtj/system_prompts_leaks",
@@ -198,5 +188,15 @@
   "public-apis/public-apis",
   "morluto/rea",
   "freeCodeCamp/freeCodeCamp",
-  "EbookFoundation/free-programming-books"
+  "EbookFoundation/free-programming-books",
+  "Significant-Gravitas/AutoGPT",
+  "bojieli/ai-agent-book",
+  "openclaw/openclaw",
+  "nilbuild/developer-roadmap",
+  "mattpocock/skills",
+  "awesome-selfhosted/awesome-selfhosted",
+  "vinta/awesome-python",
+  "NousResearch/hermes-agent",
+  "n8n-io/n8n",
+  "CodebuffAI/freebuff"
 ]
