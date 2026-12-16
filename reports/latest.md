@@ -3,52 +3,52 @@
 覆盖 AI Agent、自动化、效率工具、内容创作、热门项目、知识管理、AI 编程、一人公司。
 说明：根据主题匹配、近期活跃度、总 Star 和历史推荐记录筛选；并非每日涨星排行榜。
 
-**1. Significant-Gravitas/AutoGPT**
-分类：AI Agent、AI自动化｜⭐ 188,528｜语言：Python
-简介（原文）：AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.
-地址：https://github.com/Significant-Gravitas/AutoGPT
+**1. deepseek-ai/deepseek-harness**
+分类：全部热门项目｜⭐ 295,865｜语言：TypeScript
+简介（原文）：DeepSeek Harness: Everything is a Plugin.
+地址：https://github.com/deepseek-ai/deepseek-harness
 
-**2. bojieli/ai-agent-book**
-分类：AI Agent、AI编程/Codex｜⭐ 61,542｜语言：Python
-简介（原文）：《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码
-地址：https://github.com/bojieli/ai-agent-book
+**2. ohmyzsh/ohmyzsh**
+分类：个人效率工具｜⭐ 191,244｜语言：Shell
+简介（原文）：🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, k
+地址：https://github.com/ohmyzsh/ohmyzsh
 
-**3. openclaw/openclaw**
-分类：全部热门项目｜⭐ 396,252｜语言：TypeScript
-简介（原文）：The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
-地址：https://github.com/openclaw/openclaw
+**3. stablyai/orca**
+分类：AI自动化｜⭐ 187,762｜语言：TypeScript
+简介（原文）：Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
+地址：https://github.com/stablyai/orca
 
-**4. nilbuild/developer-roadmap**
-分类：全部热门项目｜⭐ 373,868｜语言：TypeScript
-简介（原文）：Interactive roadmaps, guides and other educational content to help developers grow in their careers.
-地址：https://github.com/nilbuild/developer-roadmap
+**4. langflow-ai/langflow**
+分类：AI内容创作｜⭐ 157,320｜语言：Python
+简介（原文）：Langflow is a powerful tool for building and deploying AI-powered agents and workflows.
+地址：https://github.com/langflow-ai/langflow
 
-**5. mattpocock/skills**
-分类：全部热门项目｜⭐ 348,089｜语言：Shell
-简介（原文）：Skills for Real Engineers. Straight from my .agents directory.
-地址：https://github.com/mattpocock/skills
+**5. langchain-ai/langchain**
+分类：AI内容创作｜⭐ 150,856｜语言：Python
+简介（原文）：The agent engineering platform.
+地址：https://github.com/langchain-ai/langchain
 
-**6. awesome-selfhosted/awesome-selfhosted**
-分类：全部热门项目｜⭐ 346,528｜语言：未标注
-简介（原文）：A list of Free Software network services and web applications which can be hosted on your own servers
-地址：https://github.com/awesome-selfhosted/awesome-selfhosted
+**6. excalidraw/excalidraw**
+分类：个人效率工具｜⭐ 137,522｜语言：TypeScript
+简介（原文）：Virtual whiteboard for sketching hand-drawn like diagrams
+地址：https://github.com/excalidraw/excalidraw
 
-**7. vinta/awesome-python**
-分类：全部热门项目｜⭐ 340,299｜语言：Python
-简介（原文）：The definitive list that answers "I want to do X in Python, which tool should I use?"
-地址：https://github.com/vinta/awesome-python
+**7. shadcn-ui/ui**
+分类：AI内容创作｜⭐ 130,747｜语言：TypeScript
+简介（原文）：Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.
+地址：https://github.com/shadcn-ui/ui
 
-**8. NousResearch/hermes-agent**
-分类：AI Agent｜⭐ 272,896｜语言：Python
-简介（原文）：The agent that grows with you
-地址：https://github.com/NousResearch/hermes-agent
+**8. microsoft/generative-ai-for-beginners**
+分类：AI内容创作｜⭐ 125,500｜语言：Jupyter Notebook
+简介（原文）：21 Lessons, Get Started Building with Generative AI 
+地址：https://github.com/microsoft/generative-ai-for-beginners
 
-**9. n8n-io/n8n**
-分类：AI自动化｜⭐ 214,255｜语言：TypeScript
-简介（原文）：Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
-地址：https://github.com/n8n-io/n8n
+**9. paperclipai/paperclip**
+分类：AI Agent｜⭐ 122,301｜语言：TypeScript
+简介（原文）：The open-source app everyone uses to manage agents at work
+地址：https://github.com/paperclipai/paperclip
 
-**10. CodebuffAI/freebuff**
-分类：AI编程/Codex｜⭐ 14,725｜语言：TypeScript
-简介（原文）：Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.
-地址：https://github.com/CodebuffAI/freebuff
+**10. rasbt/LLMs-from-scratch**
+分类：AI内容创作｜⭐ 110,046｜语言：Jupyter Notebook
+简介（原文）：Implement a ChatGPT-like LLM in PyTorch from scratch, step by step
+地址：https://github.com/rasbt/LLMs-from-scratch
