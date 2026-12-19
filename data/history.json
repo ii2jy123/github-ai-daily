@@ -1,14 +1,4 @@
 [
-  "OthmanAdi/planning-with-files",
-  "Wox-launcher/Wox",
-  "lissy93/dashy",
-  "plotly/dash",
-  "1jehuang/jcode",
-  "leon-ai/leon",
-  "iamgio/quarkdown",
-  "tonhowtf/omniget",
-  "n8n-io/nod",
-  "gamosoft/NoteDiscovery",
   "lobehub/lobehub",
   "ccch1mneyyy/dsh-Go",
   "feder-cr/Jobs_Applier_AI_Agent",
@@ -198,5 +188,15 @@
   "openinterpreter/openinterpreter",
   "hesreallyhim/awesome-claude-code",
   "HKUDS/nanobot",
-  "huginn/huginn"
+  "huginn/huginn",
+  "ayghri/i-have-adhd",
+  "usebruno/bruno",
+  "zhayujie/CowAgent",
+  "siyuan-note/siyuan",
+  "files-community/Files",
+  "langchain-ai/langgraph",
+  "lyogavin/airllm",
+  "sxyazi/yazi",
+  "can1357/oh-my-pi",
+  "ahujasid/mcp-for-blender"
 ]
