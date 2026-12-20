@@ -1,14 +1,4 @@
 [
-  "lobehub/lobehub",
-  "ccch1mneyyy/dsh-Go",
-  "feder-cr/Jobs_Applier_AI_Agent",
-  "NanmiCoder/cc-haha",
-  "codexu/note-gen",
-  "tryatlas/atlas",
-  "Orkas-AI/Orkas",
-  "Marker-Inc-Korea/AutoRAG",
-  "zk-org/zk",
-  "felinics/Memoh",
   "OpenMontageInc/OpenMontage",
   "cypress-io/cypress",
   "gogs/gogs",
@@ -198,5 +188,15 @@
   "lyogavin/airllm",
   "sxyazi/yazi",
   "can1357/oh-my-pi",
-  "ahujasid/mcp-for-blender"
+  "ahujasid/mcp-for-blender",
+  "tinyhumansai/openhuman",
+  "ShareX/ShareX",
+  "CorentinTh/it-tools",
+  "virgiliojr94/book-to-skill",
+  "TriliumNext/Trilium",
+  "khoj-ai/khoj",
+  "QwenLM/qwen-code",
+  "nocobase/nocobase",
+  "AgriciDaniel/claude-obsidian",
+  "haiwen/seafile"
 ]
