@@ -1,14 +1,4 @@
 [
-  "OpenMontageInc/OpenMontage",
-  "cypress-io/cypress",
-  "gogs/gogs",
-  "HKUDS/Vibe-Trading",
-  "kajisho5/ffmpeg-skill",
-  "microsoft/TokenEconomizer",
-  "silverbulletmd/silverbullet",
-  "pbek/QOwnNotes",
-  "eugeniughelbur/obsidian-second-brain",
-  "chaitin/MonkeyCode",
   "codecrafters-io/build-your-own-x",
   "hindsightai/hindsight",
   "wshobson/agents",
@@ -198,5 +188,15 @@
   "QwenLM/qwen-code",
   "nocobase/nocobase",
   "AgriciDaniel/claude-obsidian",
-  "haiwen/seafile"
+  "haiwen/seafile",
+  "OthmanAdi/planning-with-files",
+  "Wox-launcher/Wox",
+  "lissy93/dashy",
+  "1jehuang/jcode",
+  "leon-ai/leon",
+  "iamgio/quarkdown",
+  "elie222/rakazo",
+  "n8n-io/nod",
+  "chaitin/MonkeyAI",
+  "inkeep/openknowledge"
 ]
