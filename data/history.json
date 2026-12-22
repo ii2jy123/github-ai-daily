@@ -1,14 +1,4 @@
 [
-  "codecrafters-io/build-your-own-x",
-  "hindsightai/hindsight",
-  "wshobson/agents",
-  "VectifyAI/PageIndex",
-  "ahujasid/mcp-for-blender",
-  "Agenta-AI/agenta",
-  "inkeep/open-knowledge",
-  "basicmachines-co/basic-memory",
-  "freeplane/freeplane",
-  "Smaug6739/Alexandrie",
   "affaan-m/ECC",
   "langgenius/dify",
   "Panniantong/Agent-Reach",
@@ -198,5 +188,15 @@
   "elie222/rakazo",
   "n8n-io/nod",
   "chaitin/MonkeyAI",
-  "inkeep/openknowledge"
+  "inkeep/openknowledge",
+  "ccch1mneyyy/dsh-Go",
+  "codecrafters-io/build-your-own-x",
+  "lobehub/lobehub",
+  "HKUDS/Vibe-Trading",
+  "feder-cr/Jobs_Applier_AI_Agent",
+  "NanmiCoder/cc-haha",
+  "codexu/note-gen",
+  "tryatlas/atlas",
+  "Orkas-AI/Orkas",
+  "Dpro-at/Girru"
 ]
