@@ -1,14 +1,4 @@
 [
-  "affaan-m/ECC",
-  "langgenius/dify",
-  "Panniantong/Agent-Reach",
-  "microsoft/ai-agents-for-beginners",
-  "LibreChat-AI/LibreChat",
-  "codewhale-hq/Codewhale",
-  "public-apis/public-apis",
-  "morluto/rea",
-  "freeCodeCamp/freeCodeCamp",
-  "EbookFoundation/free-programming-books",
   "Significant-Gravitas/AutoGPT",
   "bojieli/ai-agent-book",
   "openclaw/openclaw",
@@ -198,5 +188,15 @@
   "codexu/note-gen",
   "tryatlas/atlas",
   "Orkas-AI/Orkas",
-  "Dpro-at/Girru"
+  "Dpro-at/Girru",
+  "OpenMontageInc/OpenMontage",
+  "cypress-io/cypress",
+  "gogs/gogs",
+  "Tencent/WeKnora",
+  "kajisho5/ffmpeg-skill",
+  "microsoft/TokenEconomizer",
+  "silverbulletmd/silverbullet",
+  "pbek/QOwnNotes",
+  "eugeniughelbur/obsidian-second-brain",
+  "breferrari/obsidian-mind"
 ]

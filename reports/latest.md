@@ -1,54 +1,54 @@
-# GitHub 每日精选 · 2026-12-22
+# GitHub 每日精选 · 2026-12-23
 
 覆盖 AI Agent、自动化、效率工具、内容创作、热门项目、知识管理、AI 编程、一人公司。
 说明：根据主题匹配、近期活跃度、总 Star 和历史推荐记录筛选；并非每日涨星排行榜。
 
-**1. ccch1mneyyy/dsh-Go**
-分类：AI Agent、AI编程/Codex｜⭐ 69,323｜语言：Dart
-简介（原文）：dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
-地址：https://github.com/ccch1mneyyy/dsh-Go
+**1. OpenMontageInc/OpenMontage**
+分类：AI Agent｜⭐ 90,512｜语言：Python
+简介（原文）：Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to
+地址：https://github.com/OpenMontageInc/OpenMontage
 
-**2. codecrafters-io/build-your-own-x**
-分类：全部热门项目｜⭐ 570,433｜语言：Markdown
-简介（原文）：Master programming by recreating your favorite technologies from scratch.
-地址：https://github.com/codecrafters-io/build-your-own-x
+**2. cypress-io/cypress**
+分类：AI自动化｜⭐ 51,109｜语言：TypeScript
+简介（原文）：Fast, easy and reliable testing for anything that runs in a browser.
+地址：https://github.com/cypress-io/cypress
 
-**3. lobehub/lobehub**
-分类：个人效率工具｜⭐ 86,832｜语言：TypeScript
-简介（原文）：🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.
-地址：https://github.com/lobehub/lobehub
+**3. gogs/gogs**
+分类：AI Agent｜⭐ 48,061｜语言：Go
+简介（原文）：The painless way to host your own Git service
+地址：https://github.com/gogs/gogs
 
-**4. HKUDS/Vibe-Trading**
-分类：AI Agent｜⭐ 41,927｜语言：Python
-简介（原文）："Vibe-Trading: Your Personal Trading Agent"
-地址：https://github.com/HKUDS/Vibe-Trading
+**4. Tencent/WeKnora**
+分类：AI内容创作｜⭐ 39,875｜语言：Go
+简介（原文）：Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.
+地址：https://github.com/Tencent/WeKnora
 
-**5. feder-cr/Jobs_Applier_AI_Agent**
-分类：AI自动化｜⭐ 32,918｜语言：Python
-简介（原文）：AIHawk: AI job application bot, automated job search, job hunting, auto-apply to resume-matching jobs while you sleep.
-地址：https://github.com/feder-cr/Jobs_Applier_AI_Agent
+**5. kajisho5/ffmpeg-skill**
+分类：AI编程/Codex｜⭐ 18,561｜语言：Python
+简介（原文）：Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platf
+地址：https://github.com/kajisho5/ffmpeg-skill
 
-**6. NanmiCoder/cc-haha**
-分类：AI编程/Codex｜⭐ 15,905｜语言：TypeScript
-简介（原文）：本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H5 等远程访问。 | Local-first Claude Code / AI Agent desktop workspace: multi
-地址：https://github.com/NanmiCoder/cc-haha
+**6. microsoft/TokenEconomizer**
+分类：AI编程/Codex｜⭐ 9,640｜语言：Python
+简介（原文）：Experience-Driven Black-Box Cost Control for Coding Agents
+地址：https://github.com/microsoft/TokenEconomizer
 
-**7. codexu/note-gen**
-分类：开源知识管理｜⭐ 13,156｜语言：TypeScript
-简介（原文）：Capture first. Organize later. A local-first Markdown app that turns scattered records into clear notes with AI.
-地址：https://github.com/codexu/note-gen
+**7. silverbulletmd/silverbullet**
+分类：开源知识管理｜⭐ 6,870｜语言：TypeScript
+简介（原文）：The malleable knowledge base for you and your team. Powered by Markdown and Lua.
+地址：https://github.com/silverbulletmd/silverbullet
 
-**8. tryatlas/atlas**
-分类：AI编程/Codex｜⭐ 9,057｜语言：TypeScript
-简介（原文）：Source control for agents. Use multiple coding agents, track their changes and query them in one place
-地址：https://github.com/tryatlas/atlas
+**8. pbek/QOwnNotes**
+分类：开源知识管理｜⭐ 6,012｜语言：C++
+简介（原文）：QOwnNotes is a plain-text file notepad and todo-list manager with Markdown support and Nextcloud / ownCloud integration.
+地址：https://github.com/pbek/QOwnNotes
 
-**9. Orkas-AI/Orkas**
-分类：AI自动化｜⭐ 6,465｜语言：JavaScript
-简介（原文）：Orkas is an open-source (MIT), local-first AI team for your desktop: a Commander turns your goal into to-dos and coordinates 16 built-in specialist agents plus Claude Code, Codex, 
-地址：https://github.com/Orkas-AI/Orkas
+**9. eugeniughelbur/obsidian-second-brain**
+分类：开源知识管理｜⭐ 5,764｜语言：Python
+简介（原文）：Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown in your Obsidian vault. New: Crew, one shared logbook so Claude Code, Codex, Cursor and Gro
+地址：https://github.com/eugeniughelbur/obsidian-second-brain
 
-**10. Dpro-at/Girru**
-分类：AI自动化｜⭐ 3,042｜语言：TypeScript
-简介（原文）：Open-source AI Bot — run local or remote LLMs with privacy-first design and zero setup required.
-地址：https://github.com/Dpro-at/Girru
+**10. breferrari/obsidian-mind**
+分类：开源知识管理｜⭐ 5,617｜语言：TypeScript
+简介（原文）：A self-organizing Obsidian vault that gives AI coding agents persistent memory.
+地址：https://github.com/breferrari/obsidian-mind
