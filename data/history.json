@@ -1,14 +1,4 @@
 [
-  "Significant-Gravitas/AutoGPT",
-  "bojieli/ai-agent-book",
-  "openclaw/openclaw",
-  "nilbuild/developer-roadmap",
-  "awesome-selfhosted/awesome-selfhosted",
-  "vinta/awesome-python",
-  "mattpocock/skills",
-  "practical-tutorials/project-based-learning",
-  "NousResearch/hermes-agent",
-  "n8n-io/n8n",
   "deepseek-ai/deepseek-harness",
   "ohmyzsh/ohmyzsh",
   "langflow-ai/langflow",
@@ -198,5 +188,15 @@
   "silverbulletmd/silverbullet",
   "pbek/QOwnNotes",
   "eugeniughelbur/obsidian-second-brain",
-  "breferrari/obsidian-mind"
+  "breferrari/obsidian-mind",
+  "hindsightai/hindsight",
+  "walidboulanouar/freefall",
+  "Anil-matcha/Open-Generative-AI",
+  "Thysrael/Horizon",
+  "basicmachines-co/basic-memory",
+  "Agenta-AI/agenta",
+  "tianma-if/edgeever",
+  "freeplane/freeplane",
+  "xianyu110/awesome-openclaw-tutorial",
+  "Ar9av/obsidian-wiki"
 ]

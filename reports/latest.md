@@ -1,54 +1,54 @@
-# GitHub 每日精选 · 2026-12-23
+# GitHub 每日精选 · 2026-12-24
 
 覆盖 AI Agent、自动化、效率工具、内容创作、热门项目、知识管理、AI 编程、一人公司。
 说明：根据主题匹配、近期活跃度、总 Star 和历史推荐记录筛选；并非每日涨星排行榜。
 
-**1. OpenMontageInc/OpenMontage**
-分类：AI Agent｜⭐ 90,512｜语言：Python
-简介（原文）：Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to
-地址：https://github.com/OpenMontageInc/OpenMontage
+**1. hindsightai/hindsight**
+分类：AI Agent｜⭐ 76,122｜语言：Python
+简介（原文）：Hindsight: Agent Memory That Learns
+地址：https://github.com/hindsightai/hindsight
 
-**2. cypress-io/cypress**
-分类：AI自动化｜⭐ 51,109｜语言：TypeScript
-简介（原文）：Fast, easy and reliable testing for anything that runs in a browser.
-地址：https://github.com/cypress-io/cypress
+**2. walidboulanouar/freefall**
+分类：AI Agent｜⭐ 41,932｜语言：Python
+简介（原文）：The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
+地址：https://github.com/walidboulanouar/freefall
 
-**3. gogs/gogs**
-分类：AI Agent｜⭐ 48,061｜语言：Go
-简介（原文）：The painless way to host your own Git service
-地址：https://github.com/gogs/gogs
+**3. Anil-matcha/Open-Generative-AI**
+分类：AI内容创作｜⭐ 39,998｜语言：JavaScript
+简介（原文）：Uncensored AI Image & Video Generator — Free AI image & video generation studio with 1000+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT license
+地址：https://github.com/Anil-matcha/Open-Generative-AI
 
-**4. Tencent/WeKnora**
-分类：AI内容创作｜⭐ 39,875｜语言：Go
-简介（原文）：Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.
-地址：https://github.com/Tencent/WeKnora
+**4. Thysrael/Horizon**
+分类：个人效率工具｜⭐ 16,484｜语言：Python
+简介（原文）：📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达
+地址：https://github.com/Thysrael/Horizon
 
-**5. kajisho5/ffmpeg-skill**
-分类：AI编程/Codex｜⭐ 18,561｜语言：Python
-简介（原文）：Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platf
-地址：https://github.com/kajisho5/ffmpeg-skill
+**5. basicmachines-co/basic-memory**
+分类：开源知识管理｜⭐ 5,073｜语言：Python
+简介（原文）：AI conversations that actually remember. Never re-explain your project to your AI again. Join our Discord: https://discord.gg/tyvKNccgqN
+地址：https://github.com/basicmachines-co/basic-memory
 
-**6. microsoft/TokenEconomizer**
-分类：AI编程/Codex｜⭐ 9,640｜语言：Python
-简介（原文）：Experience-Driven Black-Box Cost Control for Coding Agents
-地址：https://github.com/microsoft/TokenEconomizer
+**6. Agenta-AI/agenta**
+分类：AI自动化｜⭐ 5,012｜语言：TypeScript
+简介（原文）：Agenta is a workspace where you and your team build agents and automations.
+地址：https://github.com/Agenta-AI/agenta
 
-**7. silverbulletmd/silverbullet**
-分类：开源知识管理｜⭐ 6,870｜语言：TypeScript
-简介（原文）：The malleable knowledge base for you and your team. Powered by Markdown and Lua.
-地址：https://github.com/silverbulletmd/silverbullet
+**7. tianma-if/edgeever**
+分类：开源知识管理｜⭐ 4,626｜语言：TypeScript
+简介（原文）：AI-native note-taking app & Notion/Obsidian/Evernote alternative. Instant all-platform sync, rich notes (tables, whiteboards, mind maps, diagrams, posters), web clipper & MCP. 100%
+地址：https://github.com/tianma-if/edgeever
 
-**8. pbek/QOwnNotes**
-分类：开源知识管理｜⭐ 6,012｜语言：C++
-简介（原文）：QOwnNotes is a plain-text file notepad and todo-list manager with Markdown support and Nextcloud / ownCloud integration.
-地址：https://github.com/pbek/QOwnNotes
+**8. freeplane/freeplane**
+分类：开源知识管理｜⭐ 4,602｜语言：Java
+简介（原文）：Application for Mind Mapping, Knowledge Management, Project Management. Develop, organize and communicate your ideas and knowledge in the most effective way.
+地址：https://github.com/freeplane/freeplane
 
-**9. eugeniughelbur/obsidian-second-brain**
-分类：开源知识管理｜⭐ 5,764｜语言：Python
-简介（原文）：Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown in your Obsidian vault. New: Crew, one shared logbook so Claude Code, Codex, Cursor and Gro
-地址：https://github.com/eugeniughelbur/obsidian-second-brain
+**9. xianyu110/awesome-openclaw-tutorial**
+分类：个人效率工具｜⭐ 4,579｜语言：Shell
+简介（原文）：OpenClaw 中文教程（4500+ Star · 已出版纸质书）：安装、配置、Skills、飞书接入与避坑｜作者的 GPT-6 / Codex / Claude Code 新项目见 README 顶部
+地址：https://github.com/xianyu110/awesome-openclaw-tutorial
 
-**10. breferrari/obsidian-mind**
-分类：开源知识管理｜⭐ 5,617｜语言：TypeScript
-简介（原文）：A self-organizing Obsidian vault that gives AI coding agents persistent memory.
-地址：https://github.com/breferrari/obsidian-mind
+**10. Ar9av/obsidian-wiki**
+分类：开源知识管理｜⭐ 4,086｜语言：Python
+简介（原文）：Framework for AI agents to build and maintain a digital brain through Obsidian wiki | Memory System for Agents
+地址：https://github.com/Ar9av/obsidian-wiki
