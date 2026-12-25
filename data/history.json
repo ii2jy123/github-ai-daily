@@ -1,14 +1,4 @@
 [
-  "deepseek-ai/deepseek-harness",
-  "ohmyzsh/ohmyzsh",
-  "langflow-ai/langflow",
-  "stablyai/orca",
-  "langchain-ai/langchain",
-  "excalidraw/excalidraw",
-  "shadcn-ui/ui",
-  "microsoft/generative-ai-for-beginners",
-  "paperclipai/paperclip",
-  "rasbt/LLMs-from-scratch",
   "D4Vinci/Scrapling",
   "microsoft/playwright",
   "puppeteer/puppeteer",
@@ -198,5 +188,15 @@
   "tianma-if/edgeever",
   "freeplane/freeplane",
   "xianyu110/awesome-openclaw-tutorial",
-  "Ar9av/obsidian-wiki"
+  "Ar9av/obsidian-wiki",
+  "affaan-m/ECC",
+  "langgenius/dify",
+  "Panniantong/Agent-Reach",
+  "microsoft/ai-agents-for-beginners",
+  "LibreChat-AI/LibreChat",
+  "morluto/rea",
+  "public-apis/public-apis",
+  "freeCodeCamp/freeCodeCamp",
+  "EbookFoundation/free-programming-books",
+  "CherryHQ/cherry-studio"
 ]
