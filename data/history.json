@@ -1,14 +1,4 @@
 [
-  "D4Vinci/Scrapling",
-  "microsoft/playwright",
-  "puppeteer/puppeteer",
-  "infiniflow/ragflow",
-  "rtk-ai/rtk",
-  "career-ops-hq/career-ops",
-  "ruvnet/ruflo",
-  "hugohe3/ppt-master",
-  "rohitg00/ai-engineering-from-scratch",
-  "mvanhorn/last30days-skill",
   "obra/superpowers",
   "ZhuLinsen/daily_stock_analysis",
   "thedaviddias/Front-End-Checklist",
@@ -198,5 +188,15 @@
   "public-apis/public-apis",
   "freeCodeCamp/freeCodeCamp",
   "EbookFoundation/free-programming-books",
-  "CherryHQ/cherry-studio"
+  "CherryHQ/cherry-studio",
+  "Significant-Gravitas/AutoGPT",
+  "bojieli/ai-agent-book",
+  "openclaw/openclaw",
+  "nilbuild/developer-roadmap",
+  "mattpocock/skills",
+  "awesome-selfhosted/awesome-selfhosted",
+  "vinta/awesome-python",
+  "NousResearch/hermes-agent",
+  "n8n-io/n8n",
+  "codewhale-hq/Codewhale"
 ]
