@@ -1,14 +1,4 @@
 [
-  "obra/superpowers",
-  "ZhuLinsen/daily_stock_analysis",
-  "thedaviddias/Front-End-Checklist",
-  "asgeirtj/system_prompts_leaks",
-  "shanraisshan/claude-code-best-practice",
-  "openinterpreter/openinterpreter",
-  "Mintplex-Labs/anything-llm",
-  "hesreallyhim/awesome-claude-code",
-  "huginn/huginn",
-  "HKUDS/nanobot",
   "ayghri/i-have-adhd",
   "usebruno/bruno",
   "zhayujie/CowAgent",
@@ -198,5 +188,15 @@
   "vinta/awesome-python",
   "NousResearch/hermes-agent",
   "n8n-io/n8n",
-  "codewhale-hq/Codewhale"
+  "codewhale-hq/Codewhale",
+  "stablyai/orca",
+  "ohmyzsh/ohmyzsh",
+  "langflow-ai/langflow",
+  "langchain-ai/langchain",
+  "excalidraw/excalidraw",
+  "shadcn-ui/ui",
+  "microsoft/generative-ai-for-beginners",
+  "paperclipai/paperclip",
+  "rasbt/LLMs-from-scratch",
+  "super-productivity/super-productivity"
 ]
