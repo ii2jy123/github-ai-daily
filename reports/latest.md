@@ -1,54 +1,54 @@
-# GitHub 每日精选 · 2026-12-27
+# GitHub 每日精选 · 2026-12-28
 
 覆盖 AI Agent、自动化、效率工具、内容创作、热门项目、知识管理、AI 编程、一人公司。
 说明：根据主题匹配、近期活跃度、总 Star 和历史推荐记录筛选；并非每日涨星排行榜。
 
-**1. stablyai/orca**
-分类：AI自动化｜⭐ 215,670｜语言：TypeScript
-简介（原文）：Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
-地址：https://github.com/stablyai/orca
+**1. mvanhorn/last30days-skill**
+分类：AI Agent、AI自动化｜⭐ 88,223｜语言：Python
+简介（原文）：The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
+地址：https://github.com/mvanhorn/last30days-skill
 
-**2. ohmyzsh/ohmyzsh**
-分类：个人效率工具｜⭐ 191,699｜语言：Shell
-简介（原文）：🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, k
-地址：https://github.com/ohmyzsh/ohmyzsh
+**2. D4Vinci/Scrapling**
+分类：AI自动化｜⭐ 110,794｜语言：Python
+简介（原文）：🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for d
+地址：https://github.com/D4Vinci/Scrapling
 
-**3. langflow-ai/langflow**
-分类：AI内容创作｜⭐ 157,537｜语言：Python
-简介（原文）：Langflow is a powerful tool for building and deploying AI-powered agents and workflows.
-地址：https://github.com/langflow-ai/langflow
+**3. microsoft/playwright**
+分类：AI自动化｜⭐ 103,668｜语言：TypeScript
+简介（原文）：Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. 
+地址：https://github.com/microsoft/playwright
 
-**4. langchain-ai/langchain**
-分类：AI内容创作｜⭐ 151,227｜语言：Python
-简介（原文）：The agent engineering platform.
-地址：https://github.com/langchain-ai/langchain
+**4. infiniflow/ragflow**
+分类：AI Agent｜⭐ 96,016｜语言：Go
+简介（原文）：RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.
+地址：https://github.com/infiniflow/ragflow
 
-**5. excalidraw/excalidraw**
-分类：个人效率工具｜⭐ 138,151｜语言：TypeScript
-简介（原文）：Virtual whiteboard for sketching hand-drawn like diagrams
-地址：https://github.com/excalidraw/excalidraw
+**5. puppeteer/puppeteer**
+分类：AI自动化｜⭐ 96,012｜语言：TypeScript
+简介（原文）：JavaScript API for Chrome and Firefox
+地址：https://github.com/puppeteer/puppeteer
 
-**6. shadcn-ui/ui**
-分类：AI内容创作｜⭐ 131,717｜语言：TypeScript
-简介（原文）：Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.
-地址：https://github.com/shadcn-ui/ui
+**6. rtk-ai/rtk**
+分类：个人效率工具｜⭐ 91,431｜语言：Rust
+简介（原文）：CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
+地址：https://github.com/rtk-ai/rtk
 
-**7. microsoft/generative-ai-for-beginners**
-分类：AI内容创作｜⭐ 126,058｜语言：Jupyter Notebook
-简介（原文）：21 Lessons, Get Started Building with Generative AI 
-地址：https://github.com/microsoft/generative-ai-for-beginners
+**7. career-ops-hq/career-ops**
+分类：AI Agent｜⭐ 91,159｜语言：JavaScript
+简介（原文）：Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV,
+地址：https://github.com/career-ops-hq/career-ops
 
-**8. paperclipai/paperclip**
-分类：AI Agent｜⭐ 124,632｜语言：TypeScript
-简介（原文）：The open-source app everyone uses to manage agents at work
-地址：https://github.com/paperclipai/paperclip
+**8. hugohe3/ppt-master**
+分类：AI Agent｜⭐ 87,306｜语言：Python
+简介（原文）：AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speake
+地址：https://github.com/hugohe3/ppt-master
 
-**9. rasbt/LLMs-from-scratch**
-分类：AI内容创作｜⭐ 110,564｜语言：Jupyter Notebook
-简介（原文）：Implement a ChatGPT-like LLM in PyTorch from scratch, step by step
-地址：https://github.com/rasbt/LLMs-from-scratch
+**9. ruvnet/ruflo**
+分类：AI Agent｜⭐ 85,468｜语言：TypeScript
+简介（原文）：🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning 
+地址：https://github.com/ruvnet/ruflo
 
-**10. super-productivity/super-productivity**
-分类：个人效率工具｜⭐ 24,958｜语言：TypeScript
-简介（原文）：A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and open source.
-地址：https://github.com/super-productivity/super-productivity
+**10. CodebuffAI/freebuff**
+分类：AI编程/Codex｜⭐ 15,203｜语言：TypeScript
+简介（原文）：Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.
+地址：https://github.com/CodebuffAI/freebuff

@@ -1,14 +1,4 @@
 [
-  "ayghri/i-have-adhd",
-  "usebruno/bruno",
-  "zhayujie/CowAgent",
-  "siyuan-note/siyuan",
-  "files-community/Files",
-  "langchain-ai/langgraph",
-  "lyogavin/airllm",
-  "sxyazi/yazi",
-  "can1357/oh-my-pi",
-  "AgriciDaniel/claude-obsidian",
   "tinyhumansai/openhuman",
   "ShareX/ShareX",
   "CorentinTh/it-tools",
@@ -198,5 +188,15 @@
   "microsoft/generative-ai-for-beginners",
   "paperclipai/paperclip",
   "rasbt/LLMs-from-scratch",
-  "super-productivity/super-productivity"
+  "super-productivity/super-productivity",
+  "mvanhorn/last30days-skill",
+  "D4Vinci/Scrapling",
+  "microsoft/playwright",
+  "infiniflow/ragflow",
+  "puppeteer/puppeteer",
+  "rtk-ai/rtk",
+  "career-ops-hq/career-ops",
+  "hugohe3/ppt-master",
+  "ruvnet/ruflo",
+  "CodebuffAI/freebuff"
 ]
