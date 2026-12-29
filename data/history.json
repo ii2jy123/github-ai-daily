@@ -1,14 +1,4 @@
 [
-  "tinyhumansai/openhuman",
-  "ShareX/ShareX",
-  "CorentinTh/it-tools",
-  "virgiliojr94/book-to-skill",
-  "TriliumNext/Trilium",
-  "Tencent/WeKnora",
-  "QwenLM/qwen-code",
-  "nocobase/nocobase",
-  "haiwen/seafile",
-  "elie222/rakazo",
   "OthmanAdi/planning-with-files",
   "Wox-launcher/Wox",
   "lissy93/dashy",
@@ -198,5 +188,15 @@
   "career-ops-hq/career-ops",
   "hugohe3/ppt-master",
   "ruvnet/ruflo",
-  "CodebuffAI/freebuff"
+  "CodebuffAI/freebuff",
+  "obra/superpowers",
+  "ZhuLinsen/daily_stock_analysis",
+  "shanraisshan/claude-code-best-practice",
+  "asgeirtj/system_prompts_leaks",
+  "Mintplex-Labs/anything-llm",
+  "openinterpreter/openinterpreter",
+  "hesreallyhim/awesome-claude-code",
+  "HKUDS/nanobot",
+  "huginn/huginn",
+  "gelenmedya/rustyfiles"
 ]
