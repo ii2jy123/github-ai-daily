@@ -1,14 +1,4 @@
 [
-  "OthmanAdi/planning-with-files",
-  "Wox-launcher/Wox",
-  "lissy93/dashy",
-  "plotly/dash",
-  "1jehuang/jcode",
-  "leon-ai/leon",
-  "iamgio/quarkdown",
-  "microsoft/FreeHand",
-  "n8n-io/nod",
-  "chaitin/MonkeyAI",
   "ccch1mneyyy/dsh-Go",
   "lobehub/lobehub",
   "feder-cr/Jobs_Applier_AI_Agent",
@@ -198,5 +188,15 @@
   "hesreallyhim/awesome-claude-code",
   "HKUDS/nanobot",
   "huginn/huginn",
-  "gelenmedya/rustyfiles"
+  "gelenmedya/rustyfiles",
+  "usebruno/bruno",
+  "zhayujie/CowAgent",
+  "siyuan-note/siyuan",
+  "files-community/Files",
+  "langchain-ai/langgraph",
+  "lyogavin/airllm",
+  "sxyazi/yazi",
+  "ahujasid/mcp-for-blender",
+  "gnekt/My-Brain-Is-Full-Crew",
+  "SamurAIGPT/llm-wiki-agent"
 ]
