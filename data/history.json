@@ -1,14 +1,4 @@
 [
-  "hindsightai/hindsight",
-  "inkeep/open-knowledge",
-  "Agenta-AI/agenta",
-  "basicmachines-co/basic-memory",
-  "freeplane/freeplane",
-  "Smaug6739/Alexandrie",
-  "Ar9av/obsidian-wiki",
-  "SamurAIGPT/llm-wiki-agent",
-  "twinnydotdev/twinny",
-  "Mirix-AI/MIRIX",
   "affaan-m/ECC",
   "langgenius/dify",
   "Panniantong/Agent-Reach",
@@ -198,5 +188,15 @@
   "microsoft/FreeHand",
   "elie222/rakazo",
   "n8n-io/nod",
-  "chaitin/MonkeyAI"
+  "chaitin/MonkeyAI",
+  "ccch1mneyyy/dsh-Go",
+  "codecrafters-io/build-your-own-x",
+  "lobehub/lobehub",
+  "ayghri/i-have-adhd",
+  "HKUDS/Vibe-Trading",
+  "NanmiCoder/cc-haha",
+  "codexu/note-gen",
+  "tryatlas/atlas",
+  "Orkas-AI/Orkas",
+  "inkeep/openknowledge"
 ]

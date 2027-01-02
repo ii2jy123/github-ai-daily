@@ -1,54 +1,54 @@
-# GitHub 每日精选 · 2027-01-01
+# GitHub 每日精选 · 2027-01-02
 
 覆盖 AI Agent、自动化、效率工具、内容创作、热门项目、知识管理、AI 编程、一人公司。
 说明：根据主题匹配、近期活跃度、总 Star 和历史推荐记录筛选；并非每日涨星排行榜。
 
-**1. OthmanAdi/planning-with-files**
-分类：AI编程/Codex｜⭐ 28,909｜语言：Python
-简介（原文）：Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with 
-地址：https://github.com/OthmanAdi/planning-with-files
+**1. ccch1mneyyy/dsh-Go**
+分类：AI Agent、AI编程/Codex｜⭐ 89,150｜语言：Dart
+简介（原文）：dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
+地址：https://github.com/ccch1mneyyy/dsh-Go
 
-**2. Wox-launcher/Wox**
-分类：个人效率工具｜⭐ 27,892｜语言：Go
-简介（原文）：A cross-platform launcher that simply works
-地址：https://github.com/Wox-launcher/Wox
+**2. codecrafters-io/build-your-own-x**
+分类：全部热门项目｜⭐ 572,950｜语言：Markdown
+简介（原文）：Master programming by recreating your favorite technologies from scratch.
+地址：https://github.com/codecrafters-io/build-your-own-x
 
-**3. lissy93/dashy**
-分类：个人效率工具｜⭐ 27,349｜语言：Vue
-简介（原文）：🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more!
-地址：https://github.com/lissy93/dashy
+**3. lobehub/lobehub**
+分类：个人效率工具｜⭐ 87,049｜语言：TypeScript
+简介（原文）：🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.
+地址：https://github.com/lobehub/lobehub
 
-**4. 1jehuang/jcode**
-分类：AI编程/Codex｜⭐ 24,330｜语言：Rust
-简介（原文）：High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
-地址：https://github.com/1jehuang/jcode
+**4. ayghri/i-have-adhd**
+分类：个人效率工具｜⭐ 68,425｜语言：Python
+简介（原文）：A skill to stop your coding agent from burying the answer. ADHD-friendly output.
+地址：https://github.com/ayghri/i-have-adhd
 
-**5. leon-ai/leon**
-分类：个人效率工具｜⭐ 17,806｜语言：TypeScript
-简介（原文）：🧠 Leon is your open-source personal assistant.
-地址：https://github.com/leon-ai/leon
+**5. HKUDS/Vibe-Trading**
+分类：AI Agent｜⭐ 45,187｜语言：Python
+简介（原文）："Vibe-Trading: Your Personal Trading Agent"
+地址：https://github.com/HKUDS/Vibe-Trading
 
-**6. iamgio/quarkdown**
-分类：开源知识管理｜⭐ 16,781｜语言：Kotlin
-简介（原文）：🪐 Markdown with superpowers: from ideas to papers, presentations, websites, books, and knowledge bases.
-地址：https://github.com/iamgio/quarkdown
+**6. NanmiCoder/cc-haha**
+分类：AI编程/Codex｜⭐ 15,972｜语言：TypeScript
+简介（原文）：本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H5 等远程访问。 | Local-first Claude Code / AI Agent desktop workspace: multi
+地址：https://github.com/NanmiCoder/cc-haha
 
-**7. microsoft/FreeHand**
-分类：AI编程/Codex｜⭐ 15,557｜语言：Python
-简介（原文）：The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the
-地址：https://github.com/microsoft/FreeHand
+**7. codexu/note-gen**
+分类：开源知识管理｜⭐ 13,187｜语言：TypeScript
+简介（原文）：Capture first. Organize later. A local-first Markdown app that turns scattered records into clear notes with AI.
+地址：https://github.com/codexu/note-gen
 
-**8. elie222/rakazo**
-分类：个人效率工具｜⭐ 12,934｜语言：TypeScript
-简介（原文）：Open-source Grok Bot alternative. Choose your own model and sandbox.
-地址：https://github.com/elie222/rakazo
+**8. tryatlas/atlas**
+分类：AI编程/Codex｜⭐ 9,037｜语言：TypeScript
+简介（原文）：Source control for agents. Use multiple coding agents, track their changes and query them in one place
+地址：https://github.com/tryatlas/atlas
 
-**9. n8n-io/nod**
-分类：个人效率工具｜⭐ 8,260｜语言：TypeScript
-简介（原文）：Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the m
-地址：https://github.com/n8n-io/nod
+**9. Orkas-AI/Orkas**
+分类：AI自动化｜⭐ 5,605｜语言：JavaScript
+简介（原文）：Orkas is an open-source (MIT), local-first AI team for your desktop: a Commander turns your goal into to-dos and coordinates 16 built-in specialist agents plus Claude Code, Codex, 
+地址：https://github.com/Orkas-AI/Orkas
 
-**10. chaitin/MonkeyAI**
-分类：AI编程/Codex｜⭐ 5,613｜语言：TypeScript
-简介（原文）：AI workspace for teams
-地址：https://github.com/chaitin/MonkeyAI
+**10. inkeep/openknowledge**
+分类：开源知识管理｜⭐ 5,079｜语言：TypeScript
+简介（原文）：Beautiful, AI-native markdown IDE and LLM wiki
+地址：https://github.com/inkeep/openknowledge
